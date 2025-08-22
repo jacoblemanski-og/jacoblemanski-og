@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I am not really working on anything right now, I'm looking into learning all about GitHub though because of its real world uses.
+I'm a Computer Science Major at MSU, Majoring in Software Development and Minoring in Cyber Security.
+I like hiking, camping, fishing, biking, reading, and video games.
+
+# Thanks for reading!
+
 <!--
 **jacoblemanski-og/jacoblemanski-og** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
